@@ -42,7 +42,7 @@ var urls=[
 	'qefxktlj.cc',
 ];                                                                                                                  
 
-var JumpPage="https://umumvihyim.cc";
+var JumpPage="https://pouexubta.cc";
 
 var newestUrls = [];
 
